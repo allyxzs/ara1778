@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "lift": "Snatch",
+      "load_kg": 80,
+      "reps": 3,
+      "sets": 4,
+      "angle_deg": 42,
+      "target_deg": 45,
+      "rpe": 8,
+      "cues": [
+        "hips through",
+        "patient pull"
+      ]
+    },
+    {
+      "lift": "Clean & jerk",
+      "load_kg": 105,
+      "reps": 2,
+      "sets": 4,
+      "angle_deg": 47,
+      "target_deg": 45,
+      "rpe": 8.5,
+      "cues": [
+        "hips through",
+        "tall chest"
+      ]
+    },
+    {
+      "lift": "Back squat",
+      "load_kg": 140,
+      "reps": 5,
+      "sets": 3,
+      "angle_deg": 90,
+      "target_deg": 90,
+      "rpe": 7.5,
+      "cues": [
+        "brace"
+      ]
+    }
+  ]
+}
